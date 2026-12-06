@@ -1,90 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio de Mathis Vincent</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mathis Vincent, étudiant en génie logiciel à l’ÉTS. Projets web, API Java et parcours.">
+  <title>Mathis Vincent — Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=studio">
+  <script src="animations.js?v=studio" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Mathis Vincent</h1>
-    <p>Étudiant en Techniques de l’informatique – Passionné par le développement et l’innovation numérique</p>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="wrap topbar" id="accueil">
+    <a class="brand" href="#accueil">Mathis Vincent</a>
+    <nav aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
-
-  <main>
-    <section id="apropos">
-      <h2>🧑‍💼 À propos de moi</h2>
-      <p>Étudiant en <strong>Techniques de l’informatique</strong> au <strong>Cégep Marie-Victorin</strong>, je combine une solide formation académique avec une expérience pratique acquise chez <strong>Desjardins</strong>. Passionné par le développement logiciel, la cybersécurité et l'innovation numérique, je cherche à contribuer à des projets stimulants qui allient technologie et impact social.</p>
+  <main id="contenu">
+    <section class="wrap hero" aria-labelledby="titre">
+      <div>
+        <p class="label">Mathis Vincent · Étudiant à l’ÉTS</p>
+        <h1 id="titre">Développement<br>logiciel et <em>web.</em></h1>
+      </div>
+      <div class="hero-details">
+        <p>API Java, applications web et génie logiciel. À la recherche d’un stage ou d’un emploi.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projets">Voir les projets <span aria-hidden="true">↓</span></a>
+          <a class="button" href="CV_Mathis_Vincent.pdf" download>Mon CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
     </section>
-
-    <section id="competences">
-      <h2>🛠️ Compétences</h2>
-      <ul>
-        <li><strong>Langages de programmation :</strong> Python, Java, C++</li>
-        <li><strong>Technologies web :</strong> HTML, CSS, JavaScript, React</li>
-        <li><strong>Bases de données :</strong> SQL, MySQL</li>
-        <li><strong>Outils :</strong> Git, Docker, Visual Studio Code</li>
-        <li><strong>Soft skills :</strong> Travail d'équipe, résolution de problèmes, communication efficace</li>
-      </ul>
-    </section>
-
-    <section id="experience">
-      <h2>💼 Expériences professionnelles</h2>
-      <div class="experience">
-        <h3>Desjardins – Stagiaire en informatique</h3>
-        <p><em>Été 2024</em></p>
-        <ul>
-          <li>Participation au développement et à la maintenance d'applications internes</li>
-          <li>Collaboration avec les équipes de développement pour améliorer les processus existants</li>
-          <li>Réalisation de tests et débogage pour assurer la qualité des logiciels</li>
-        </ul>
+    <section class="wrap section" id="projets" aria-labelledby="titre-projets">
+      <div class="section-heading">
+        <div>
+          <h2 id="titre-projets">Projets</h2>
+          <p>Applications web, API Java et développement mobile.</p>
+        </div>
+        <a class="inline-link" href="https://github.com/Mathis1187">Voir mon GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="cards">
+        <article class="card card-clients" data-reveal>
+          <figure class="card-media">
+            <img src="assets/clients.webp" width="960" height="540" alt="Illustration d’un tableau de gestion des clients" loading="lazy">
+            <figcaption>Visuel représentatif</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="label">Application web</p>
+            <h3>Gestion de clients</h3>
+            <p>Démo full stack pour consulter, créer et modifier des fiches clients.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Java</li></ul>
+            <a class="inline-link" href="https://github.com/Mathis1187/fullstack-demo" aria-label="Voir le code de Gestion de clients sur GitHub">Voir le code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card card-api" data-reveal>
+          <figure class="card-media">
+            <img src="assets/api.webp" width="960" height="540" alt="Illustration d’une console reliée à des services API" loading="lazy">
+            <figcaption>Visuel représentatif</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="label">Backend</p>
+            <h3>API de gestion de séries</h3>
+            <p>API REST pour gérer des séries et des comptes, avec authentification JWT et contrôle des rôles.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>JWT</li></ul>
+            <a class="inline-link" href="https://github.com/Mathis1187/simple_website_backend" aria-label="Voir le code de l’API de gestion de séries sur GitHub">Voir le code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card card-mobile" data-reveal>
+          <figure class="card-media">
+            <img src="assets/mobile.webp" width="960" height="540" alt="Illustration de deux écrans mobiles avec graphiques" loading="lazy">
+            <figcaption>Visuel représentatif</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="label">Projet scolaire en équipe</p>
+            <h3>Application mobile crypto</h3>
+            <p>Application de consultation de données avec fiches, graphiques et liste de favoris.</p>
+            <ul class="tags" aria-label="Technologies"><li>React Native</li><li>TypeScript</li></ul>
+            <a class="inline-link" href="https://github.com/Mathis1187/Projet_Final_Mobile_GR1_E2" aria-label="Voir le code de l’application mobile sur GitHub">Voir le code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card card-interfaces" data-reveal>
+          <figure class="card-media">
+            <img src="assets/interfaces.webp" width="960" height="540" alt="Illustration de trois maquettes d’interface" loading="lazy">
+            <figcaption>Visuel représentatif</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="label">Projet scolaire</p>
+            <h3>Interfaces humain-machine</h3>
+            <p>Travail réalisé dans le cadre du cours Interfaces humain-machine.</p>
+            <ul class="tags" aria-label="Technologies"><li>CSS</li></ul>
+            <a class="inline-link" href="https://github.com/Mathis1187/Interface_Humain" aria-label="Voir le code d’Interfaces humain-machine sur GitHub">Voir le code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card card-portfolio" data-reveal>
+          <figure class="card-media">
+            <img src="assets/portfolio.webp" width="960" height="540" alt="Illustration d’un portfolio web avec une galerie de cartes" loading="lazy">
+            <figcaption>Visuel représentatif</figcaption>
+          </figure>
+          <div class="card-body">
+            <p class="label">Site web</p>
+            <h3>Portfolio personnel</h3>
+            <p>Ce site présente mes projets, mes études et mon expérience en développement.</p>
+            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="inline-link" href="https://github.com/Mathis1187/mathis1187.github.io" aria-label="Voir le dépôt du portfolio sur GitHub">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="formation">
-      <h2>🎓 Formation</h2>
-      <div class="formation">
-        <h3>Cégep Marie-Victorin – DEC en Techniques de l’informatique</h3>
-        <p><em>Septembre 2023 – Présent</em></p>
+    <section class="wrap section" id="parcours" aria-labelledby="titre-parcours" data-reveal>
+      <div class="section-heading"><h2 id="titre-parcours">Parcours</h2></div>
+      <div class="path">
+        <div class="timeline" id="experience">
+          <article>
+            <p class="label">Été 2024 · Desjardins</p>
+            <h3>Stage en informatique</h3>
+            <p>Développement d’API Java, maintenance d’applications internes, tests et débogage.</p>
+          </article>
+          <article id="formation">
+            <p class="label">En cours · ÉTS</p>
+            <h3>Baccalauréat en génie logiciel</h3>
+          </article>
+          <article>
+            <p class="label">Diplôme obtenu · Cégep Marie-Victorin</p>
+            <h3>DEC en Techniques de l’informatique</h3>
+          </article>
+        </div>
+        <div class="path-side">
+          <section class="note" id="competences">
+            <h3>Compétences</h3>
+            <p>Java, Spring Boot, React, JavaScript, Git et SQL.</p>
+          </section>
+          <section class="note" id="certifications">
+            <h3>Certificat Code Warrior</h3>
+            <p>Sécurité des API Java.</p>
+          </section>
+        </div>
       </div>
     </section>
 
-    <section id="projets">
-      <h2>🏆 Projets scolaires</h2>
-      <div class="projet">
-        <h3>TheClassMain – Gestion de Rappel</h3>
-        <p><strong>Description :</strong> Application de gestion des alertes de paiements pour les étudiants du collège. Elle permet d'émettre et gérer des factures, recevoir des notifications pour ne pas rater une date limite, avec un calendrier intégré et une interface utilisateur intuitive.</p>
-        <p><strong>Fonctionnalités :</strong></p>
-        <ul>
-          <li>Organisation des rappels de paiement</li>
-          <li>Création et gestion des factures</li>
-          <li>Alertes et notifications de paiement</li>
-          <li>Suivi en temps réel des paiements et rappels passés</li>
-          <li>Recherche et sélection des rappels selon date, montant ou état</li>
-          <li>Interface simple et intuitive</li>
-        </ul>
-        <p><strong>Technologies utilisées :</strong> WPF (XAML) pour le front-end, Figma pour les maquettes, Trello pour l'organisation du travail</p>
-        <p><strong>Collaborateurs :</strong> Pape Momath Diba, Yanis Djenadi, Mathis Vincent, Mario Silva</p>
+    <section class="contact" id="contact" aria-labelledby="titre-contact" data-reveal>
+      <div class="wrap contact-layout">
+        <div>
+          <h2 id="titre-contact">Contact</h2>
+          <p>Pour discuter d’un stage ou d’un emploi en développement logiciel ou web.</p>
+        </div>
+        <a class="button primary" href="https://www.linkedin.com/in/mathis-vincent-0150b1387/">Me contacter sur LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-
-    <section id="cv">
-      <h2>📄 Mon CV</h2>
-      <p>Vous pouvez consulter ou télécharger mon CV pour plus de détails sur mon parcours et mes compétences.</p>
-      <a href="CV_Mathis_Vincent.pdf" class="cv-btn" download>Télécharger mon CV</a>
-    </section>
-
-    <section id="objectifs">
-      <h2>📌 Objectifs professionnels</h2>
-      <p>Je cherche à intégrer une équipe dynamique où je pourrai appliquer mes compétences techniques et développer de nouvelles aptitudes. Mon objectif est de contribuer à des projets innovants dans le domaine des technologies de l’information, tout en continuant à apprendre et à évoluer professionnellement.</p>
-    </section>
+    <footer class="wrap footer"><a href="#projets">Retour aux projets <span aria-hidden="true">↑</span></a></footer>
   </main>
-
-  <footer>
-    <p>🔗<a href="https://www.linkedin.com/in/mathis-vincent-0150b1387/" target="_blank">LinkedIn</a> | 
-       <a href="https://github.com/Mathis1187" target="_blank">GitHub</a></p>
-    <p>© 2025 Mathis Vincent</p>
-  </footer>
 </body>
 </html>
